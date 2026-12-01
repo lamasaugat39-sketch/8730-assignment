@@ -1,2 +1,0 @@
-0000000000000000000000000000000000000000 fd90cbc6f8b2b398209b6b0dbbdb598d44f8c4ea BSMM 8730 team <8730-assignment@localhost> 1795814091 +0530	branch: Created from HEAD
-fd90cbc6f8b2b398209b6b0dbbdb598d44f8c4ea bff89466db4825940d9884459bb994fb161bd1de BSMM 8730 team <8730-assignment@localhost> 1795814091 +0530	commit: Add MariaDB schema, load notebook, analysis queries, dump and ERD.

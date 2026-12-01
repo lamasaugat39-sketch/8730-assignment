@@ -1,6 +1,0 @@
-0000000000000000000000000000000000000000 d5720c64c66e59fab047e6c442119686022d751b BSMM 8730 team <8730-assignment@localhost> 1795814090 +0530	commit (initial): Add collected market, macro and issuer data with source documentation.
-d5720c64c66e59fab047e6c442119686022d751b fd90cbc6f8b2b398209b6b0dbbdb598d44f8c4ea BSMM 8730 team <8730-assignment@localhost> 1795814090 +0530	merge feature/data-cleaning: Merge made by the 'ort' strategy.
-fd90cbc6f8b2b398209b6b0dbbdb598d44f8c4ea 57ff0a64715c90b448540650a01db4afdecccabb BSMM 8730 team <8730-assignment@localhost> 1795814091 +0530	merge feature/mysql-schema: Merge made by the 'ort' strategy.
-57ff0a64715c90b448540650a01db4afdecccabb f3adc5b72de3fda8252bc09b678829c79ff208f6 BSMM 8730 team <8730-assignment@localhost> 1795814091 +0530	merge feature/analysis-and-recommendation: Merge made by the 'ort' strategy.
-f3adc5b72de3fda8252bc09b678829c79ff208f6 ae60684c914e00a7807be6e0dbeacba2c8c3bb88 BSMM 8730 team <8730-assignment@localhost> 1795817208 +0530	merge feature/reorganize-submission: Merge made by the 'ort' strategy.
-ae60684c914e00a7807be6e0dbeacba2c8c3bb88 0fb6f3ce797ea941a8a78eb9cec4318bde20a5da BSMM 8730 team <8730-assignment@localhost> 1795817249 +0530	merge feature/packaging-note: Merge made by the 'ort' strategy.
